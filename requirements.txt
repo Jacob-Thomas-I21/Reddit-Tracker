@@ -1,0 +1,12 @@
+praw>=7.7
+streamlit>=1.35
+pandas>=2.2
+plotly>=5.22
+python-dotenv>=1.0
+croniter>=2.0
+requests>=2.31
+scipy>=1.13
+numpy>=1.26
+# LLM (add later when ENABLE_LLM=true)
+# anthropic>=0.28
+# openai>=1.30
